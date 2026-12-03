@@ -17,6 +17,36 @@
     <style>
         body { font-family: 'Segoe UI', Roboto, Helvetica, Arial, sans-serif; }
     </style>
+    .cta-container-top {
+    margin: 35px 0;
+    text-align: left; /* Zmień na 'center', jeśli wolisz przycisk na środku */
+}
+
+.cta-button {
+    display: inline-block;
+    background-color: #0056b3; /* Zaufany, psychologiczny niebieski */
+    color: #ffffff !important;
+    padding: 16px 32px;
+    font-size: 1.15rem;
+    font-weight: bold;
+    text-decoration: none;
+    border-radius: 8px;
+    transition: background-color 0.3s ease, transform 0.2s ease;
+    box-shadow: 0 4px 6px rgba(0, 0, 0, 0.1);
+}
+
+.cta-button:hover, .cta-button:focus {
+    background-color: #004494;
+    transform: translateY(-2px);
+    box-shadow: 0 6px 12px rgba(0, 0, 0, 0.15);
+}
+
+.cta-subtext {
+    font-size: 0.85rem;
+    color: #666666;
+    margin-top: 12px;
+    font-style: italic;
+}
 </head>
 <body class="bg-gray-50 text-gray-800 antialiased">
 
@@ -43,6 +73,13 @@
                 <li><strong>Dla kogo:</strong> Osoby w wieku od 18 do 21 lat z aktywnym kontem w mediach społecznościowych.</li>
                 <li><strong>Czas trwania:</strong> Około 10–12 minut.</li>
                 <li><strong>Bezpieczeństwo:</strong> Badanie jest w 100% anonimowe (nie zbieramy adresów e-mail).</li>
+                <!-- Główny przycisk wezwania do działania -->
+<div class="cta-container-top">
+    <a href="https://forms.gle/RJerbu9bbm1H8M4t8" class="cta-button" target="_blank" rel="noopener noreferrer">
+        Przejdź do anonimowej ankiety
+    </a>
+    <p class="cta-subtext">Otworzy się w nowej karcie (Google Forms)</p>
+</div>
             </ul>
         </section>
 
